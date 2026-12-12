@@ -1,0 +1,7 @@
+dist/
+Rainmeter/
+*.exe
+*.xml
+*.bak
+*.tmp
+*.zip
